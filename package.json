@@ -14,7 +14,8 @@
     "test:watch": "vitest",
     "electron": "electron .",
     "electron:dev": "electron . --dev",
-    "electron:build": "npm run build && electron-builder"
+    "electron:build": "npm run build && electron-builder",
+    "build:pages": "tsc -b && vite build --mode pages"
   },
   "build": {
     "appId": "com.reportsystem.tutoria",
