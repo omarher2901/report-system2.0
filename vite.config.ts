@@ -8,11 +8,11 @@ import tailwindcss from "@tailwindcss/vite";
 export default defineConfig(({ mode }) => ({
   plugins: [react(), tailwindcss()],
 
-  // GitHub Pages y Electron utilizan rutas diferentes.
-  base:
-    mode === "pages"
-      ? "/report-system2.0/"
-      : "./",
+  // GitHub Pages: ruta del repositorio.
+  // Electron y desarrollo: rutas relativas.
+  base: mode === "pages"
+    ? "/report-system2.0/"
+    : "./",
 
   build: {
     chunkSizeWarningLimit: 2000,
